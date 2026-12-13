@@ -1,0 +1,13 @@
+# SQLite database created when the demo runs
+orders.db
+orders.db-shm
+orders.db-wal
+
+# Build artifacts
+/orders
+/bin/
+*.test
+*.out
+
+# macOS
+.DS_Store
